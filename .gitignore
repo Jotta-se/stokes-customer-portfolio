@@ -1,0 +1,23 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+
+# Input data (large raw CSV files — add locally before running the pipeline)
+input/
+
+# Generated outputs (CSVs, images, interactive HTML reports)
+output/
+
+# uv lock file (optional to track; keeping for reproducibility)
+# uv.lock
+
+# OS files
+.DS_Store
+Thumbs.db
