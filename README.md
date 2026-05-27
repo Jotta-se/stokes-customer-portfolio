@@ -70,4 +70,6 @@ O projeto já incluiu pacotes como `jupyter` e `ipykernel` como dependências ba
 ```powershell
 uv run jupyter notebook
 ```
-E então navegue e abra o arquivo `POC_01.ipynb`.
+E então navegue e abra o arquivo `POC_01.ipynb`. Ou migre para o Google Colaboratory (https://colab.research.google.com/) e execute lá.
+
+Aproveite sem parcimônia!
