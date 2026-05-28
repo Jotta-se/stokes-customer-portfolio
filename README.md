@@ -5,6 +5,8 @@ Este repositório contém uma pipeline de dados em Python para processamento, an
 A base teórica e de negócios para a construção desta pipeline foi desenvolvida no artigo:
 **[O que o Teorema de Stokes tem a dizer sobre sua carteira de clientes?](https://medium.com/@jorluc/o-que-o-teorema-de-stokes-tem-a-dizer-sobre-sua-carteira-de-clientes-a9e4ad45c)**
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.20411333.svg)](https://doi.org/10.5281/zenodo.20411333)
+
 ## Estrutura do Projeto
 
 * `input/`: Diretório que deve conter os dados brutos de entrada.
